@@ -10,11 +10,9 @@ Mode 3: Introduce a question, idea, direction or vision that can be discussed an
 
 ## Share a project
 
-Select **Discussions → New discussion → Projects**. Include a title, your name, contribution mode, short description, and materials. Click **Start discussion**.
+Invited participants share project descriptions, files, and comments in a private GitHub repository. Accept your email invitation from GitHub and sign in, creating a free account if needed. Then open the [meeting’s private project board](https://github.com/ZongruiYang1/kpz-boundaries-2026-projects/discussions/categories/projects). If you have trouble getting access, please email Zongrui.
 
-## Upload files
-
-Open [materials](materials/) → **Add file → Upload files → Commit changes**, then link the files in your project discussion. You can also drag PDFs or ZIPs directly into a discussion message.
+Click **New discussion** and select **Projects** if prompted. Give your post a title and include your name, contribution mode, and a short description. Drag any PDFs or ZIP files into the text box, or paste a link that participants can open. Click **Start discussion** to share your project with the group.
 
 ## Comments and discussion
 
